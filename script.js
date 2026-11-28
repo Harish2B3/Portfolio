@@ -236,6 +236,7 @@ function boot() {
     .to('.nav', { y: 0, duration: 0.9 }, 2.0)
     .to('.hero__scroll', { opacity: 1, duration: 0.8 }, 2.5)
     .add(() => { html.classList.remove('is-locked'); ScrollTrigger.refresh(); }, 2.3);
+  window.addEventListener('load', () => ScrollTrigger.refresh());
 
   /* ---- Hero scroll-out (wide screens only: on phones the text sits below the photo and must stay readable) ---- */
   const mm = gsap.matchMedia();
